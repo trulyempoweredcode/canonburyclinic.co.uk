@@ -125,3 +125,5 @@
 /videos.php
 /blog/back-pain-angles-explained-by-an-osteopath.html
 /blog/what-to-expect-from-shockwave-therapy-at-your-first-session.html
+/blog/common-misconceptions-about-neck-pain-osteopathy.html
+/blog/laser-therapy-at-canonbury-what-you-need-to-know.html
